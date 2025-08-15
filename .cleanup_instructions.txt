@@ -1,0 +1,9 @@
+Manual cleanup may be required for the following items if deletion fails due to OS locks or permissions:
+
+- Delete the entire `server/` folder (old Node.js backend)
+- Delete `test-excel.js` (Node.js test script)
+- Delete any files in `downloads/` and `uploads/` you do not need
+
+All other files are needed for your Python backend and React frontend.
+
+If you see errors about files not found, they may have already been deleted or moved. Refresh your file explorer and try again if needed.

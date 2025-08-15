@@ -1,0 +1,10 @@
+image_path,bank_name,table_columns,camelot_flavor
+pdf_images/icicibank_page1.png,ICICI Bank,"DATE,MODE,PARTICULARS,DEPOSITS,WITHDRAWALS,BALANCE",lattice
+pdf_images/icicibank_page2.png,ICICI Bank,"DATE,MODE,PARTICULARS,DEPOSITS,WITHDRAWALS,BALANCE",lattice
+pdf_images/icicibank_page3.png,ICICI Bank,"DATE,MODE,PARTICULARS,DEPOSITS,WITHDRAWALS,BALANCE",lattice
+pdf_images/HDFC_redacted_page1.png,HDFC Bank,"DATE,DESCRIPTION,DEPOSIT,WITHDRAWAL,BALANCE",hybrid
+pdf_images/HDFC_redacted_page2.png,HDFC Bank,"DATE,DESCRIPTION,DEPOSIT,WITHDRAWAL,BALANCE",hybrid
+pdf_images/HDFC_redacted_page3.png,HDFC Bank,"DATE,DESCRIPTION,DEPOSIT,WITHDRAWAL,BALANCE",hybrid
+pdf_images/yesbank_redacted_page1.png,Yes Bank,"DATE,PARTICULARS,DEPOSIT,WITHDRAWAL,BALANCE",stream
+pdf_images/yesbank_redacted_page2.png,Yes Bank,"DATE,PARTICULARS,DEPOSIT,WITHDRAWAL,BALANCE",stream
+pdf_images/yesbank_redacted_page3.png,Yes Bank,"DATE,PARTICULARS,DEPOSIT,WITHDRAWAL,BALANCE",stream

@@ -1,0 +1,10 @@
+image_path,pdf_file
+pdf_images\HDFC_redacted_page1.png,HDFC_redacted.pdf
+pdf_images\HDFC_redacted_page2.png,HDFC_redacted.pdf
+pdf_images\HDFC_redacted_page3.png,HDFC_redacted.pdf
+pdf_images\icicibank_page1.png,icicibank.pdf
+pdf_images\icicibank_page2.png,icicibank.pdf
+pdf_images\icicibank_page3.png,icicibank.pdf
+pdf_images\yesbank_redacted_page1.png,yesbank_redacted.pdf
+pdf_images\yesbank_redacted_page2.png,yesbank_redacted.pdf
+pdf_images\yesbank_redacted_page3.png,yesbank_redacted.pdf
